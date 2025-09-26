@@ -1,0 +1,310 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="Medical Cap Plus - Vente de produits médicaux, paramédicaux et orthopédiques à Nabeul. Equipements médicaux, orthopédie, aides à la mobilité.">
+    <title>Medical Cap Plus - Produits médicaux et orthopédiques</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="styles.css">
+    <script type="text/javascript" src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js">
+    </script>
+    <script type="text/javascript">
+        (function () {
+            emailjs.init({
+                publicKey: "l69kVBcWANNXNujh_",
+            });
+        })();
+    </script>
+</head>
+
+<body>
+    <!-- Email Dialog -->
+    <div class="email-dialog" id="emailDialog">
+        <div class="dialog-content">
+            <div class="dialog-header">
+                <h3>Contactez-nous</h3>
+                <button class="close-dialog">&times;</button>
+            </div>
+            <div class="dialog-body">
+                <form id="emailForm">
+                    <div class="form-group">
+                        <label for="name">Nom complet</label>
+                        <input type="text" id="name" name="name" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="email">Email</label>
+                        <input type="email" id="email" name="email" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="subject">Sujet</label>
+                        <input type="text" id="subject" name="subject" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="message">Message</label>
+                        <textarea id="message" name="message" required></textarea>
+                    </div>
+                    <button type="submit" class="submit-btn" id="submitBtn">Envoyer</button>
+                    <div class="form-message" id="formMessage"></div>
+                </form>
+            </div>
+        </div>
+    </div>
+
+    <!-- Floating Chat Bot Button -->
+    <div class="floating-chat-btn" id="floatingChatBtn">
+        <i class="fas fa-envelope"></i>
+        <span class="chat-tooltip">Contactez-nous</span>
+    </div>
+
+    <!-- Scroll to top button -->
+    <div class="scroll-to-top">
+        <i class="fas fa-chevron-up"></i>
+    </div>
+
+    <!-- Header -->
+    <header id="header">
+        <div class="container header-container">
+            <div class="logo">
+                <span class="logo-icon">
+                    <img class="logo-img" src="img/logo.jpg" alt="Medical Cap Plus Logo" srcset="">
+                </span>
+                <h1>Medical Cap Plus</h1>
+            </div>
+            <button class="mobile-menu-btn">☰</button>
+            <nav>
+                <ul>
+                    <li><a href="#accueil">Accueil</a></li>
+                    <li><a href="#produits">Produits</a></li>
+                    <li><a href="#galerie">Galerie</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                    <li><button class="nav-contact-btn" id="openDialogBtn">Contactez-nous</button></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" id="accueil">
+        <div class="container hero-content">
+            <h2>Vente de Produits médicaux, paramédicaux et orthopédiques</h2>
+            <p>Découvrez notre gamme complète d'équipements médicaux et orthopédiques de qualité pour améliorer votre
+                bien-être au quotidien.</p>
+            <a href="#produits" class="cta-button">Découvrir nos produits</a>
+        </div>
+    </section>
+
+    <!-- Trust Indicators -->
+    <section class="trust-section">
+        <div class="container trust-container">
+            <div class="trust-item">
+                <div class="trust-icon"><i class="fas fa-history"></i></div>
+                <h3>+10 ans d'expérience</h3>
+                <p>Une décennie au service de votre santé</p>
+            </div>
+            <div class="trust-item">
+                <div class="trust-icon"><i class="fas fa-certificate"></i></div>
+                <h3>Produits certifiés</h3>
+                <p>Normes de qualité médicale respectées</p>
+            </div>
+            <div class="trust-item">
+                <div class="trust-icon"><i class="fas fa-user-md"></i></div>
+                <h3>Conseil personnalisé</h3>
+                <p>Des experts à votre écoute</p>
+            </div>
+            <div class="trust-item">
+                <div class="trust-icon"><i class="fas fa-shipping-fast"></i></div>
+                <h3>Livraison rapide</h3>
+                <p>Service efficace dans toute la région</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Products Section -->
+    <section class="products-section" id="produits">
+        <div class="container">
+            <div class="section-title">
+                <h2>Nos Produits</h2>
+                <p>Découvrez notre large gamme de produits médicaux, paramédicaux et orthopédiques</p>
+            </div>
+            <div class="products-grid">
+                <!-- Product Card 1 -->
+                <div class="product-card">
+                    <div class="product-image">
+                        <i class="fas fa-stethoscope"></i>
+                    </div>
+                    <div class="product-content">
+                        <h3>Équipements médicaux et paramédicaux</h3>
+                        <ul>
+                            <li>Bondages tous genres</li>
+                            <li>Chaussettes, bas, collants variés</li>
+                            <li>Lambiottats, ceintures ombilicales et inguinales</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Product Card 2 -->
+                <div class="product-card">
+                    <div class="product-image">
+                        <i class="fas fa-bone"></i>
+                    </div>
+                    <div class="product-content">
+                        <h3>Orthopédie</h3>
+                        <ul>
+                            <li>Colliers, bondages et attelles orthopédiques</li>
+                            <li>Semelles sur podographes</li>
+                            <li>Plâtres en résine et thermoformables</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Product Card 3 -->
+                <div class="product-card">
+                    <div class="product-image">
+                        <i class="fas fa-wheelchair"></i>
+                    </div>
+                    <div class="product-content">
+                        <h3>Aides à la mobilité</h3>
+                        <ul>
+                            <li>Cannes, déambulateurs</li>
+                            <li>Fauteuils (aménagés, électriques)</li>
+                            <li>Tricycles à moteur</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Product Card 4 -->
+                <div class="product-card">
+                    <div class="product-image">
+                        <i class="fas fa-pills"></i>
+                    </div>
+                    <div class="product-content">
+                        <h3>Produits spécialisés</h3>
+                        <ul>
+                            <li>Nécessaire pour colostomie</li>
+                            <li>Prothèses mammaires</li>
+                            <li>Et bien d'autres produits</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section class="gallery-section" id="galerie">
+        <div class="container">
+            <div class="section-title">
+                <h2>Notre Univers</h2>
+                <p>Découvrez notre environnement professionnel et nos produits en situation</p>
+            </div>
+            <div class="gallery-grid">
+                <div class="gallery-item">
+                    <img src="img/galerie/employe.jpeg" alt="Employé Medical Cap Plus">
+                    <i class="fas fa-user-md"></i>
+                </div>
+                <div class="gallery-item">
+                    <img src="img/galerie/giving_medical.jpeg" alt="Service médical">
+                    <i class="fas fa-procedures"></i>
+                </div>
+                <div class="gallery-item">
+                    <img src="img/galerie/heart.jpeg" alt="Soins cardiaques">
+                    <i class="fas fa-heartbeat"></i>
+                </div>
+                <div class="gallery-item">
+                    <img src="img/galerie/local.jpeg" alt="Local Medical Cap Plus">
+                    <i class="fas fa-clinic-medical"></i>
+                </div>
+                <div class="gallery-item">
+                    <img src="img/galerie/pharmacy.jpeg" alt="Pharmacie">
+                    <i class="fas fa-ambulance"></i>
+                </div>
+                <div class="gallery-item">
+                    <img src="img/galerie/computer.jpeg" alt="Technologie médicale">
+                    <i class="fas fa-laptop-medical"></i>
+                </div>
+            </div>
+        </div>
+    </section>
+    <br><br>
+
+    <!-- Contact Section -->
+    <section class="contact-section" id="contact">
+        <div class="container">
+            <div class="contact-container">
+                <div class="contact-info">
+                    <h3>Contactez-nous</h3>
+                    <div class="contact-details">
+                        <p><span class="contact-icon"><i class="fas fa-map-marker-alt"></i></span> Av. de la République,
+                            A côté de l'école Santé - 8000 Nabeul</p>
+                        <p><span class="contact-icon"><i class="fas fa-phone"></i></span> Tél./Fax: 72 22 22 22</p>
+                        <p><span class="contact-icon"><i class="fas fa-envelope"></i></span> E-mail: bh.ms@topnet.in</p>
+                        <p><span class="contact-icon"><i class="fas fa-id-card"></i></span> Code T.V.A. 000 MB 921438 C
+                            - R.C.: B0730652005</p>
+                    </div>
+                    <div class="social-icons">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                    </div>
+                </div>
+                <div class="map-placeholder">
+                    <div class="map-content">
+                        <iframe
+                            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d51354.21619222804!2d10.664009236688328!3d36.44212276134807!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x130299ba26f1afcf%3A0x1eecb77e91378f87!2sM%C3%A9dical%20sant%C3%A9%20services%20Nabeul!5e0!3m2!1sen!2stn!4v1758740451055!5m2!1sen!2stn"
+                            width="100%" height="350" style="border:0; border-radius: 10px;" allowfullscreen=""
+                            loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container footer-container">
+            <div class="footer-column">
+                <h3>Medical Cap Plus</h3>
+                <p>Votre partenaire santé depuis plus de 10 ans. Produits médicaux, paramédicaux et orthopédiques de
+                    qualité.</p>
+                <div class="social-icons">
+                    <a href="#"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                    <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                </div>
+            </div>
+
+            <div class="footer-column">
+                <h3>Nos produits</h3>
+                <ul>
+                    <li><a href="#">Équipements médicaux</a></li>
+                    <li><a href="#">Produits orthopédiques</a></li>
+                    <li><a href="#">Aides à la mobilité</a></li>
+                    <li><a href="#">Produits spécialisés</a></li>
+                </ul>
+            </div>
+            <div class="footer-column">
+                <h3>Heures d'ouverture</h3>
+                <ul>
+                    <li>Lun - Ven: 8h00 - 18h00</li>
+                    <li>Samedi: 8h00 - 13h00</li>
+                    <li>Dimanche: Fermé</li>
+                </ul>
+            </div>
+        </div>
+        <div class="container copyright">
+            <p>&copy; 2025 Medical Cap Plus. Tous droits réservés.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
